@@ -3,7 +3,7 @@
 An end-to-end exploratory data analysis and interactive **Sales Performance Dashboard** built in **Microsoft Excel** using the `global_superstore_2016.xlsx` dataset (`51,290` retail transactions across global markets).
 
 > **Dashboard Preview:**
-> ![Sales Performance Dashboard](screenshots/dashboard_preview.png)
+> ![Sales-Performance-Dashboard](screenshots/dashboard_preview.png)
 
 ---
 
